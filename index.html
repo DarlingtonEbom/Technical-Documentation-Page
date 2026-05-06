@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Technical Documentation Page</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav id="navbar">
+    <header>
+    <h1>Python Documentation</h1>
+    </header>
+    <ul>
+      <li><a class="nav-link" href="#Introduction">Introduction</a></li>
+      <li><a class="nav-link" href="#What_you_should_already_know">What You Should Already Know</a></li>
+      <li><a class="nav-link" href="#History">History</a></li>
+      <li><a class="nav-link" href="#Hello_world">Hello World</a></li>
+      <li><a class="nav-link" href="#Reference">Reference</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-doc">
+
+    <section class="main-section" id="Introduction">
+    <header>  <h2>Introduction</h2> </header>
+      <p>Python is a high-level, general-purpose programming language. Its design philosophy emphasizes code readability with the use of significant indentation.</p>
+      <p>Python is dynamically typed and garbage-collected. It supports multiple programming paradigms, including structured (particularly procedural), object-oriented, and functional programming. It is often described as a "batteries included" language due to its comprehensive standard library.</p>
+      <ul>
+        <li>Python 2.0 was released in 2000. Python 3.0, released in 2008, was a major revision not completely backward-compatible with earlier versions.</li>
+        <li>Python 2.7.18, released in 2020, was the last release of Python 2.</li>
+        <li>Python consistently ranks as one of the most popular programming languages and is widely used in the machine learning community.</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="What_you_should_already_know">
+      <header><h2>What You Should Already Know</h2></header>
+      <p>This guide assumes you have the following basic background:</p>
+      <ul>
+        <li>A general understanding of the Internet and the World Wide Web (WWW).</li>
+        <li>Good working knowledge of HyperText Markup Language (HTML).</li>
+        <li>Some programming experience. If you are new to programming, try one of the tutorials linked on the Python main page.</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="History">
+     <header> <h2>History</h2></header>
+      <p>Python was conceived in the late 1980s by Guido van Rossum at Centrum Wiskunde & Informatica (CWI) in the Netherlands as a successor to the ABC programming language. It was inspired by SETL, capable of exception handling and interfacing with the Amoeba operating system.</p>
+      <p>Its implementation began in December 1989. Van Rossum was the sole lead developer until July 2018, when he announced his "permanent vacation" from responsibilities as Python's "benevolent dictator for life".</p>
+      <p>In January 2019, core developers elected a five-member Steering Council to lead the project.</p>
+      <p>Python 2.0 was released on October 16, 2000, with features such as list comprehensions, garbage collection, reference counting, and Unicode support.</p>
+    </section>
+
+    <section class="main-section" id="Hello_world">
+      <header><h2>Hello World</h2></header>
+      <p>To get started with Python, open your code editor and write your first "Hello, World!" program:</p>
+      
+      <h3>Hello World</h3>
+      <pre><code>print("Hello, World!")</code></pre>
+
+      <h3>If Statement</h3>
+      <pre><code>a = 33
+b = 200
+if b > a:
+  print("b is greater than a")</code></pre>
+
+      <h3>Elif Statement</h3>
+      <pre><code>a = 33
+b = 33
+if b > a:
+  print("b is greater than a")
+elif a == b:
+  print("a and b are equal")</code></pre>
+
+      <h3>Else Statement</h3>
+      <pre><code>a = 200
+b = 33
+if b > a:
+  print("b is greater than a")
+elif a == b:
+  print("a and b are equal")
+else:
+  print("a is greater than b")</code></pre>
+
+      <h3>Or Operator</h3>
+      <pre><code>a = 200
+b = 33
+c = 500
+if a > b or a > c:
+  print("At least one of the conditions is True")</code></pre>
+
+      <h3>Loop Example</h3>
+      <pre><code>for i in range(5):
+  print(i)</code></pre>
+    </section>
+
+    <section class="main-section" id="Reference">
+      <header><h2>Reference</h2></header>
+       <p class="bold">PYTHON.</p>
+      <p>Python is a good language to learn.</p>
+      <ul>
+        <li>All content in this page is derived from the <a href="https://en.wikipedia.org/wiki/Python_(programming_language)" target="_blank" rel="noopener noreferrer">Python Wikipedia article</a>.</li>
+      </ul>
+    </section>
+
+  </main>
+<footer>
+  <div class="footer-content">
+    <p>&copy; 2025 Python Docs Tutorial</p>
+  </div>
+</footer>
+
+  
+</body>
+</html>
